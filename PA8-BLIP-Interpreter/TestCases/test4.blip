@@ -1,0 +1,120 @@
+// Test 1: Variable Re-initialization and Re-assignment
+text "Test 1: Variable Re-initialization and Re-assignment\n"
+var x 10
+text "x is initially: "
+output x
+text "\n"
+var x 5      // Should show warning and set x to 5
+text "x after re-initialization: "
+output x
+text "\n"
+set y 7      // Should show warning and set y to 7
+text "y after setting without declaration: "
+output y
+text "\n\n"
+
+// Test 2: Complex Expressions
+text "Test 2: Complex Expressions\n"
+var a 5
+var b 3
+text "(5*3)+(5-3) should be 17: "
+output + * a b - a b
+text "\n\n"
+
+// Test 3: Unary Operators
+text "Test 3: Unary Operators\n"
+var z 5
+text "-5 should be: "
+output ~ z
+text "\n"
+text "!5 (should be 0): "
+output ! z
+text "\n"
+text "!0 (should be 1): "
+output ! 0
+text "\n\n"
+
+// Test 4: Text Output with and without Quotes
+text "Test 4: Text Output\n"
+text SingleWord
+text "\n"
+text "Multiple words in quotes"
+text "\n"
+text "Text with \n newline"
+text "\n\n"
+
+// Test 5: Comments
+text "Test 5: Comments\n"
+// This is a full line comment
+var comment_test 42 // This is an end of line comment
+text "comment_test value: "
+output comment_test
+text "\n\n"
+
+// Test 6: Logic Operations
+text "Test 6: Logic Operations\n"
+text "&&: 5 && 3 (should be 1): "
+output && 5 3
+text "\n"
+text "||: 0 || 0 (should be 0): "
+output || 0 0
+text "\n"
+text ">: 5 > 3 (should be 1): "
+output > 5 3
+text "\n"
+text "<: 2 < 7 (should be 1): "
+output < 2 7
+text "\n"
+text "==: 5 == 5 (should be 1): "
+output == 5 5
+text "\n"
+text "!=: 6 != 6 (should be 0): "
+output != 6 6
+text "\n\n"
+
+// Test 7: Mixed Operations
+text "Test 7: Mixed Operations\n"
+var c 10
+var d 2
+text "Complex: (10 * 2) - (10 / 2) should be 15: "
+output - * c d / c d
+text "\n\n"
+
+// Test 8: Nested Expressions
+text "Test 8: Nested Expressions\n"
+text "(3 + (4 * 2)) should be 11: "
+output + 3 * 4 2
+text "\n"
+text "((5 + 5) * (10 - 8)) should be 20: "
+output * + 5 5 - 10 8
+text "\n\n"
+
+// Test 9: Variable Updates
+text "Test 9: Variable Updates\n"
+var counter 1
+text "counter starts at: "
+output counter
+text "\n"
+set counter + counter 1
+text "counter after +1: "
+output counter
+text "\n"
+set counter * counter 2
+text "counter after *2: "
+output counter
+text "\n\n"
+
+// Test 10: Edge Cases with Expressions
+text "Test 10: Edge Cases with Expressions\n"
+text "1 + 0: "
+output + 1 0
+text "\n"
+text "5 / 1: "
+output / 5 1
+text "\n"
+text "5 % 2: "
+output % 5 2
+text "\n"
+text "Comparison of equal values (==): "
+output == 42 42
+text "\n"

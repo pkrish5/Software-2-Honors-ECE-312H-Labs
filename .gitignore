@@ -1,0 +1,48 @@
+# Compiled files
+*.out
+*.o
+*.exe
+*.class
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Language specific
+# C/C++
+*.a
+*.lib
+
+# Java
+*.jar
+target/
+
+# Python
+*.pyc
+*.pyo
+__pycache__/
+venv/
+env/
+*.egg-info/
+
+# Valgrind logs
+valgrind.log
+*.valgrind.log*
